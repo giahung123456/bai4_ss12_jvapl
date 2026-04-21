@@ -1,0 +1,6 @@
+Phần 1 - Phân tích: Cơ chế quản lý cấu hình mặc định
+Spring Boot quản lý cấu hình thông qua một cơ chế gọi là Externalized Configuration (Cấu hình ngoài).
+
+Cơ chế: Spring Boot sử dụng một hệ thống phân cấp cấu hình. Khi ứng dụng khởi chạy, nó tìm kiếm các giá trị từ file application.properties (hoặc application.yml) trong classpath. Nếu không tìm thấy, nó sẽ sử dụng các giá trị mặc định được định nghĩa sẵn trong các Auto-configuration classes của Spring Boot.
+
+Danh sách cấu hình: Bạn có thể tìm thấy danh sách đầy đủ các thuộc tính có sẵn (như server.port, server.servlet.context-path, v.v.) trong trang Spring Boot Common Application Properties trên tài liệu chính thức của Spring.
